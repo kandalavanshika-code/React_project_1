@@ -1,0 +1,50 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #56CD82, #8256CD);
+  --glass-bg: linear-gradient(135deg, #8256cd79, #56cd827c);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --accent-color: #ffffff;
+  --accent-hover: #ffb7e3;
+  --font-family: Poppins, sans-serif;
+  --border-radius: 20px;
+  --transition-speed: 0.4s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg-gradient);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+
+p,
+span,
+small {
+  font-weight: 300;
+}
+
+a {
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+#root {
+  height: 100vh;
+}
